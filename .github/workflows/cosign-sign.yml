@@ -56,7 +56,7 @@ jobs:
           echo "Verified OK"
 
       - name: Upload Signed Artifacts Package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: release-signed-package
           path: |
